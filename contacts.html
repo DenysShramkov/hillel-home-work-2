@@ -4,6 +4,9 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Контакти</title>
+	<style>
+		form > div { margin: 1em 0; }
+	</style>
 </head>
 <body>
 	<header>
@@ -20,15 +23,15 @@
 		<p>Це навчальна форма: надсилання повідомлень не налаштовано.</p>
 
 		<form>
-			<p>
+			<div>
 				<label for="name">Ім'я *</label><br>
 				<input type="text" id="name" name="name" required>
-			</p>
-			<p>
+			</div>
+			<div>
 				<label for="email">Електронна пошта *</label><br>
 				<input type="email" id="email" name="email" required>
-			</p>
-			<p>
+			</div>
+			<div>
 				<label for="subject">Тема звернення *</label><br>
 				<select id="subject" name="subject" required>
 					<option value="" selected disabled>Оберіть тему</option>
@@ -36,11 +39,11 @@
 					<option value="feedback">Відгук</option>
 					<option value="other">Інше</option>
 				</select>
-			</p>
-			<p>
+			</div>
+			<div>
 				<label for="message">Повідомлення *</label><br>
 				<textarea id="message" name="message" rows="5" cols="40" required></textarea>
-			</p>
+			</div>
 			<button type="submit">Надіслати</button>
 		</form>
 	</main>
